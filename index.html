@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>성남시 도서관 바로가기</title>
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+background-color: #f4f6f8;
+color: #333;
+display: flex;
+justify-content: center;
+padding: 28px 16px 40px;
+}
+.container {
+width: 100%;
+max-width: 480px;
+}
+h1 {
+font-size: 1.35rem;
+text-align: center;
+margin-bottom: 20px;
+color: #1a1f27;
+}
+.card {
+background: #fff;
+border-radius: 14px;
+padding: 18px;
+margin-bottom: 14px;
+box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+.card h2 {
+font-size: 1.05rem;
+margin-bottom: 12px;
+color: #2b6cb0;
+}
+.btn-group {
+display: flex;
+flex-direction: column;
+gap: 9px;
+}
+a.btn {
+display: block;
+text-decoration: none;
+text-align: center;
+padding: 12px 14px;
+border-radius: 10px;
+font-weight: 600;
+font-size: 0.94rem;
+transition: background 0.2s;
+}
+.btn-seat {
+background-color: #ebf4ff;
+color: #2b6cb0;
+}
+.btn-seat:hover {
+background-color: #d6e8ff;
+}
+.btn-meal {
+background-color: #fef3c7;
+color: #b45309;
+}
+.btn-meal:hover {
+background-color: #fde68a;
+}
+.btn-home {
+background-color: #f1f5f9;
+color: #334155;
+}
+.btn-home:hover {
+background-color: #e2e8f0;
+}
+</style>
+</head>
+<body>
+<div class="container">
+<h1>📚 성남시 도서관 바로가기</h1>
+
+<!-- 수내도서관 -->
+<div class="card">
+<h2>수내도서관</h2>
+<div class="btn-group">
+<a href="http://www.snlib.go.kr/sn/contents/roomStatus.do" target="_blank" class="btn btn-seat">열람실 잔여좌석 보기</a>
+<a href="https://www.snlib.go.kr/sn/index.do" target="_blank" class="btn btn-home">📅 메인 홈페이지 (휴관일 확인)</a>
+</div>
+</div>
+
+<!-- 중앙도서관 -->
+<div class="card">
+<h2>성남시 중앙도서관</h2>
+<div class="btn-group">
+<a href="http://www.snlib.go.kr/ct/contents/roomStatus.do" target="_blank" class="btn btn-seat">열람실 잔여좌석 보기</a>
+<a href="https://www.snlib.go.kr/ct/menu/10128/bbs/20004/bbsPostList.do" target="_blank" class="btn btn-meal">🍱 구내식당 식단표 보기</a>
+<a href="https://www.snlib.go.kr/ct/index.do" target="_blank" class="btn btn-home">📅 메인 홈페이지 (휴관일 확인)</a>
+</div>
+</div>
+
+<!-- 서현도서관 -->
+<div class="card">
+<h2>서현도서관</h2>
+<div class="btn-group">
+<a href="https://www.google.com/search?q=%EC%84%9C%ED%98%84%EB%8F%84%EC%84%9C%EA%B4%80+%EC%97%B4%EB%9E%8C%EC%8B%A4&sca_esv=d2832821af9caab8&biw=411&bih=741&sxsrf=AKL5yDhbjo0NfhEGsQqbjajqdu5HhcXF6w%3A1798251399595&ei=hyMva_z0I-_d2roPj86ZyAI&oq=%EC%84%9C%ED%98%84%EB%8F%84%EC%84%9C%EA%B4%80+%EC%97%B4%EB%9E%8C%EC%8B%A4&gs_lp=EhNtb2JpbGUtZ3dzLXdpei1zZXJwIhnshJztmITrj4TshJzqtIAg7Je0656M7IukMgQQIxgnMgsQLhiABBjHARivATIFEAAYgAQyBBAAGB4yBRAhGKABMgUQIRigATIFECEYoAFI_AZQhwFYtARwAXgBkAEAmAHiAaABngWqAQUwLjMuMbgBA8gBAPgBAZgCA6ACqgLCAgQQABhHmAMAiAYBkAYKkgcDMS4yoAe1G7IHAzAuMrgHqALCBwMwLjPIBwaACAE&sclient=mobile-gws-wiz-serp#ebo=0" target="_blank" class="btn btn-seat">열람실 잔여좌석 보기</a>
+<a href="https://www.snlib.go.kr/sh/menu/12185/bbs/21101/bbsPostList.do" target="_blank" class="btn btn-meal">🍱 구내식당 식단표 보기</a>
+<a href="https://www.snlib.go.kr/sh/index.do" target="_blank" class="btn btn-home">📅 메인 홈페이지 (휴관일 확인)</a>
+</div>
+</div>
+</div>
+</body>
+</html>
